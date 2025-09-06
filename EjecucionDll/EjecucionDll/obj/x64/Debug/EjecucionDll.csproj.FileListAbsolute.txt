@@ -1,0 +1,17 @@
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\EjecucionDll.exe.config
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\EjecucionDll.exe
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\EjecucionDll.pdb
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\CapaVista.dll
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\CapaControlador.dll
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\CapaModelo.dll
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\CapaVista.pdb
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\CapaControlador.pdb
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\bin\x64\Debug\CapaModelo.pdb
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.csproj.AssemblyReference.cache
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.Form1.resources
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.Properties.Resources.resources
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.csproj.GenerateResource.cache
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.csproj.CoreCompileInputs.cache
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.csproj.CopyComplete
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.exe
+C:\Users\juank\source\repos\EjecucionDll\EjecucionDll\obj\x64\Debug\EjecucionDll.pdb

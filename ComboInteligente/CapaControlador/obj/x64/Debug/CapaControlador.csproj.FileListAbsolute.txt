@@ -1,0 +1,9 @@
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\bin\x64\Debug\CapaControlador.dll
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\bin\x64\Debug\CapaControlador.pdb
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\bin\x64\Debug\CapaModelo.dll
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\bin\x64\Debug\CapaModelo.pdb
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\obj\x64\Debug\CapaControlador.csproj.AssemblyReference.cache
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\obj\x64\Debug\CapaControlador.csproj.CoreCompileInputs.cache
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\obj\x64\Debug\CapaControlador.csproj.CopyComplete
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\obj\x64\Debug\CapaControlador.dll
+C:\Users\juank\source\repos\ComboInteligente\CapaControlador\obj\x64\Debug\CapaControlador.pdb
